@@ -1,0 +1,1 @@
+A page about scripts used before switch to new nix version
