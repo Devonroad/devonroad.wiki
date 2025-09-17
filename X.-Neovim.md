@@ -1,0 +1,1 @@
+A page about Neovim and how it can be used in Nix used cases
