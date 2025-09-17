@@ -1,0 +1,1 @@
+A page about nix syntax and programming paradigm
