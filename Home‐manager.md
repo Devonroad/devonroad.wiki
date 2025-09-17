@@ -1,0 +1,1 @@
+A page about home-manager standalone and flake-based
